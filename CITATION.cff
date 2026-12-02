@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Taixu Sense: A 50 Hz Raw Screen and Audio Sensor Layer for Desktop Agents"
+version: 44.7
+date-released: 2026-12-01
+license: Apache-2.0
+repository-code: "https://github.com/taixu-universe/taixu-sense"
+url: "https://github.com/taixu-universe/taixu-sense"
+authors:
+  - family-names: "太虚宇宙"
+    given-names: ""
+    alias: "Taixu Universe"
+abstract: >-
+  A Windows desktop physical-measurement layer that captures screen and system
+  audio at 50 Hz, exposes 178 physical columns and raw detail pixels through
+  shared memory, and deliberately provides no semantics, labels, predictions,
+  or actuators.
+keywords:
+  - desktop sensing
+  - computer-use agents
+  - active perception
+  - screen capture
+  - WASAPI loopback
+  - NVIDIA optical flow
+  - AGI perception

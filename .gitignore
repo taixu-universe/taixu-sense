@@ -1,0 +1,20 @@
+# 构建产物
+bin/
+obj/
+out/
+*.user
+*.suo
+.vs/
+
+# 运行数据（可能含屏幕/音频隐私）
+*.csv
+*.bgra
+*.wav
+*.bin
+*.log
+实战.csv
+启动.pid
+
+# 本机
+.DS_Store
+Thumbs.db

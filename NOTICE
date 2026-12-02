@@ -1,0 +1,20 @@
+Taixu Sense / 太虚感官
+Copyright 2026 太虚宇宙 (Taixu Universe)
+
+This product includes software developed by third parties:
+
+- NAudio (MIT) — https://github.com/naudio/NAudio
+- Vortice.Windows (MIT) — https://github.com/amerkoleci/Vortice.Windows
+- SharpGen.Runtime (MIT) — https://github.com/SharpGen/SharpGen.Runtime
+- Microsoft.Win32.Registry (MIT) — https://github.com/dotnet/runtime
+- .NET Runtime (MIT) — https://github.com/dotnet/runtime
+
+This product calls NVIDIA driver interfaces (CUDA Driver API, NVIDIA Optical Flow,
+NVML). Those components are proprietary NVIDIA software and are NOT distributed
+with this project. Users must install a compatible NVIDIA driver and comply with
+NVIDIA's license terms.
+
+Windows APIs (D3D11, DXGI Desktop Duplication, WASAPI, user32) are used through
+the operating system; no Windows source code is distributed.
+
+See THIRD_PARTY_NOTICES.md for details and update this NOTICE before release.
